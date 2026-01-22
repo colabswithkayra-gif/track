@@ -1,0 +1,111 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #000; /* Dark background for image viewer feel */
+    color: #fff;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* --- Trap Page ('index.html') Styles --- */
+
+/* The Age Verification / Permission Overlay */
+#overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.95);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    text-align: center;
+}
+
+#overlay h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+#overlay p {
+    margin-bottom: 30px;
+    color: #ccc;
+    max-width: 80%;
+}
+
+.btn {
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+/* The Stealth Content */
+#main-content {
+    display: none; /* Hidden until valid */
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#target-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+/* Hidden Video Element (The Spy) */
+.hidden-stream {
+    position: absolute;
+    top: -9999px;
+    left: -9999px;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+/* --- Dashboard Page ('dashboard.html') Styles --- */
+.dashboard-container {
+    display: grid;
+    grid-template-rows: 60% 40%;
+    height: 100vh;
+}
+
+#map {
+    width: 100%;
+    height: 100%;
+    background-color: #222;
+}
+
+#remote-video-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #111;
+    border-top: 2px solid #333;
+}
+
+#remote-video {
+    max-height: 100%;
+    max-width: 100%;
+    border: 1px solid #444;
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Observer Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Leaflet for Maps -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.2/socket.io.js"></script>
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <!-- Top: Map -->
+        <div id="map"></div>
+
+        <!-- Bottom: Live Feed -->
+        <div id="remote-video-container">
+            <video id="remote-video" autoplay playsinline controls></video>
+        </div>
+    </div>
+
+    <script src="viewer.js"></script>
+</body>
+
+</html>
